@@ -1,0 +1,7 @@
+.{
+    .name = .super_gojo_adventures,
+    .version = "0.0.1",
+    .minimum_zig_version = "0.16.0",
+    .paths = .{""},
+    .fingerprint = 0x95a467466ee01460,
+}
